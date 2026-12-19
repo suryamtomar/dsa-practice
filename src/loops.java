@@ -1,4 +1,4 @@
-
+//import java.util.Scanner;
 public class loops {
     public static void main(String[] args) {
 
@@ -86,28 +86,12 @@ public class loops {
 //            }
 //            i++;
 //        }
-
-        int i=1;
-        while(i<=4){
-           int j=1;
-           while(j<=3){
-               System.out.println("i="+i+",j="+j);j++;
-           }
-           i++;
-        }
-
-
-
-
-
-
-
 //        3.Do While loop:
-//        int i=1;
-//        do{
-//            System.out.println(i);
-//            i++;
-//        }while(i==2);
+        int i=1;
+        do{
+            System.out.println(i);
+            i++;
+        }while(i<=5);
 
 
 
@@ -122,7 +106,7 @@ public class loops {
 //                }
 //
 //                System.out.println("Correct!");
-
-
-    }
+//
+//
+  }
 }
