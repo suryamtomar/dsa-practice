@@ -11,57 +11,61 @@ public class conditionalStatements {
 //                }
 
         //2. If-Else-If Ladder
-        int accuracy =32;
-        if(accuracy>=90){
-            System.out.println(
-                    "Excellent"
-            );
-        }else if(accuracy>=80){
-            System.out.println(
-                    "Very Good"
-            );
-        }else if(accuracy>=60){
-            System.out.println(
-                    "Good"
-            );
-        }
-        else if(accuracy>=50){
-            System.out.println(
-                    "Need Improvement"
-            );
-        }
-        else if(accuracy==32){
-            System.out.println(
-                    "Pass"
-            );
-        }
-        else{
-            System.out.println(
-                    "Failed"
-            );
-        }
+//        int accuracy =32;
+//        if(accuracy>=90){
+//            System.out.println(
+//                    "Excellent"
+//            );
+//        }else if(accuracy>=80){
+//            System.out.println(
+//                    "Very Good"
+//            );
+//        }else if(accuracy>=60){
+//            System.out.println(
+//                    "Good"
+//            );
+//        }
+//        else if(accuracy>=50){
+//            System.out.println(
+//                    "Need Improvement"
+//            );
+//        }
+//        else if(accuracy==32){
+//            System.out.println(
+//                    "Pass"
+//            );
+//        }
+//        else{
+//            System.out.println(
+//                    "Failed"
+//            );
+//        }
         //3.Nested If-else Statement
-//        boolean hasSubscription=true;
-//        int solvedProblems=190;
-//        if (hasSubscription){
-//            if (solvedProblems>200){
+//        boolean hasSubscription = true;
+//        int solvedProblems = 190;
+//        if (hasSubscription) {
+//            if (solvedProblems > 200) {
 //                System.out.println("unlock advanced sheet");
-//            }else {
+//            } else {
 //                System.out.println("lock advanced sheet");
 //            }
 //            ;
-//        }else{
+//        } else {
 //            System.out.println("upgrade to premium");
 //        }
+
         //4.Ternary operator
-       // The ternary operator in Java is a shorthand way of writing a simple if-else statement.
+        // The ternary operator in Java is a shorthand way of writing a simple if-else statement.
         //basic syntax=>
 //        variable = (condition) ? value_if_true : value_if_false;
 //        int age  =13;
 //        String bunty =(age>18) ? "eligible " : "not eligible";
 //        System.out.println(bunty+" to vote");
+        int age =18;
+        String bunty=(age>=18)?"eligible" : "not eligible";
+        System.out.println(bunty+" to vote");
 
-      //5.Switch statement
+        //5.Switch statement
 //        System.out.println("Enter the value for day : ");
 //        Scanner sc = new Scanner(System.in);
 //        int day = sc.nextInt();
@@ -90,3 +94,4 @@ public class conditionalStatements {
 
     }
 }
+
