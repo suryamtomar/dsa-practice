@@ -3,14 +3,14 @@
 public class conditionalStatements {
     public static void main(String[] args) {
         //1.If-Else Statement
-//                int age=19;
-//                if(age<=18){
+//                int age=18;
+//                if(age<18){
 //                    System.out.println("You are not eligible to vote");
 //                }else{
 //                    System.out.println("You are eligible to vote");
 //                }
-               int age=28;
-               if(age<=18){
+               int age=18;
+               if(age<18){
                    System.out.println("You are a teenager");
                }else{
                    System.out.println("You are not a teenager");
