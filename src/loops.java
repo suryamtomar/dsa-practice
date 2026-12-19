@@ -20,26 +20,14 @@ public class loops {
 //        for (int i=1;i<=10;i+=2){
 //            System.out.println(i);
 //        }
-
-
-
-
-
-        for(int i=1;i<=10;i=i+2){
-            System.out.println(i);
-        }
-
-
-
-
-
-
-
 //        Example 3:to print even value till 10:-
 //        for (int i=2;i<=10;i+=2){
 //            System.out.println(i);
 //
 //        }
+        for (int i = 2; i <= 10; i+=2) {
+            System.out.println(i);
+        }
 
 //
 //
