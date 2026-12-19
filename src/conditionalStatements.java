@@ -1,4 +1,4 @@
-import java.util.Scanner;
+//import java.util.Scanner;
 
 public class conditionalStatements {
     public static void main(String[] args) {
@@ -14,7 +14,7 @@ public class conditionalStatements {
                    System.out.println("You are a teenager");
                }else{
                    System.out.println("You are not a teenager");
-               };
+               }
         //2. If-Else-If Ladder
 //        int accuracy =90;
 //        if(accuracy>=90){
