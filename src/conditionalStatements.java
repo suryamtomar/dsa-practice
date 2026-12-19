@@ -9,42 +9,37 @@ public class conditionalStatements {
 //                }else{
 //                    System.out.println("You are eligible to vote");
 //                }
-               int age=18;
-               if(age<18){
-                   System.out.println("You are a teenager");
-               }else{
-                   System.out.println("You are not a teenager");
-               }
+
         //2. If-Else-If Ladder
-//        int accuracy =90;
-//        if(accuracy>=90){
-//            System.out.println(
-//                    "Excellent"
-//            );
-//        }else if(accuracy>=80){
-//            System.out.println(
-//                    "Very Good"
-//            );
-//        }else if(accuracy>=60){
-//            System.out.println(
-//                    "Good"
-//            );
-//        }
-//        else if(accuracy>=50){
-//            System.out.println(
-//                    "Need Improvement"
-//            );
-//        }
-//        else if(accuracy==32){
-//            System.out.println(
-//                    "Pass"
-//            );
-//        }
-//        else{
-//            System.out.println(
-//                    "Failed"
-//            );
-//        }
+        int accuracy =32;
+        if(accuracy>=90){
+            System.out.println(
+                    "Excellent"
+            );
+        }else if(accuracy>=80){
+            System.out.println(
+                    "Very Good"
+            );
+        }else if(accuracy>=60){
+            System.out.println(
+                    "Good"
+            );
+        }
+        else if(accuracy>=50){
+            System.out.println(
+                    "Need Improvement"
+            );
+        }
+        else if(accuracy==32){
+            System.out.println(
+                    "Pass"
+            );
+        }
+        else{
+            System.out.println(
+                    "Failed"
+            );
+        }
         //3.Nested If-else Statement
 //        boolean hasSubscription=true;
 //        int solvedProblems=190;
