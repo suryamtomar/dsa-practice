@@ -29,18 +29,18 @@ public class loops {
 //
 //       2.Nested loops
 //       Example 1:
-        for (int i=1; i<=4; i++){
-            for (int j=1; j<=4; j++){
-                System.out.println(j);
-            }
-            System.out.println();
-        }
-//        Example 2:
-//        for (int i=1;i<=3;i++){
-//            for (int j=1;j<=3;j++){
-//                System.out.println("i ="+i+",j="+j);
+//        for (int i=1; i<=4; i++){
+//            for (int j=1; j<=4; j++){
+//                System.out.println(j);
 //            }
+//            System.out.println();
 //        }
+//        Example 2:
+        for (int i=1;i<=3;i++){
+            for (int j=1;j<=3;j++){
+                System.out.println("i ="+i+",j="+j);
+            }
+        }
 //        Example 3:with break:-
 //        for (int i=1;i<=10;i++){
 //           if(i==5){
