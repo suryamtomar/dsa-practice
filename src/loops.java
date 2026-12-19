@@ -42,19 +42,19 @@ public class loops {
 //            }
 //        }
 //        Example 3:with break:-
-        for (int i=1;i<=10;i++){
-           if(i==5){
-               break;
-           }
-            System.out.println(i);
-        }
-//        Example 4:with continue:-
 //        for (int i=1;i<=10;i++){
-//            if(i==5){
-//                continue;
-//            }
+//           if(i==5){
+//               break;
+//           }
 //            System.out.println(i);
 //        }
+//        Example 4:with continue:-
+        for (int i=1;i<=10;i++){
+            if(i==5){
+                continue;
+            }
+            System.out.println(i);
+        }
 //        Example 5:using continue with another example:-
 //        for (int i = 1; i <= 10; i++) {
 //            if(i==1||i==2||i==3||i==4){
