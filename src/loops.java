@@ -1,4 +1,4 @@
-//import java.util.Scanner;
+import java.util.Scanner;
 public class loops {
     public static void main(String[] args) {
 
@@ -87,26 +87,26 @@ public class loops {
 //            i++;
 //        }
 //        3.Do While loop:
-        int i=1;
-        do{
-            System.out.println(i);
-            i++;
-        }while(i<=5);
+//        int i=1;
+//        do{
+//            System.out.println(i);
+//            i++;
+//        }while(i<=5);
 
 
 
 //        example for while loop by taking input :-
-//                Scanner input = new Scanner(System.in);
-//                int secret = 7;
-//                int guess = 0;
-//
-//                while (guess != secret) {
-//                    System.out.print("Guess the number: ");
-//                    guess = input.nextInt();
-//                }
-//
-//                System.out.println("Correct!");
-//
+                Scanner input = new Scanner(System.in);
+                int secret = 7;
+                int guess = 0;
+
+                while (guess != secret) {
+                    System.out.print("Guess the number: ");
+                    guess = input.nextInt();
+                }
+
+                System.out.println("Correct!");
+
 //
   }
 }
