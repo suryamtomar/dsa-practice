@@ -9,10 +9,13 @@ public class loops {
 //            // code to be executed
 //        }
 //        ..................
-//        Example 1:
+////        Example 1:
 //        for (int i=1;i<=5;i++){
 //            System.out.println("print value : "+i);
 //        }
+        for (int i=1;i<=10;i++){
+            System.out.println(i);
+        }
 //        Example 2:to print odd value till 10:-
 //        for (int i=1;i<=10;i+=2){
 //            System.out.println(i);
@@ -84,11 +87,11 @@ public class loops {
 //            i++;
 //        }
 //        3.Do While loop:
-        int i=1;
-        do{
-            System.out.println(i);
-            i++;
-        }while(i==2);
+//        int i=1;
+//        do{
+//            System.out.println(i);
+//            i++;
+//        }while(i==2);
 
 
 
