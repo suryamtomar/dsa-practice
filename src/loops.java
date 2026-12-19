@@ -72,10 +72,10 @@ public class loops {
 //               }
 //        ...............
 //        Example 1:
-        int i=1;    //initialization
-        while(i<=5){    //condition
-            System.out.println(i);i++;  //update
-        }
+//        int i=1;    //initialization
+//        while(i<=5){    //condition
+//            System.out.println(i);i++;  //update
+//        }
 //        Example 2:Nested while loop:-
 //        int i=1;
 //        while(i<=2){
@@ -86,6 +86,22 @@ public class loops {
 //            }
 //            i++;
 //        }
+
+        int i=1;
+        while(i<=4){
+           int j=1;
+           while(j<=3){
+               System.out.println("i="+i+",j="+j);j++;
+           }
+           i++;
+        }
+
+
+
+
+
+
+
 //        3.Do While loop:
 //        int i=1;
 //        do{
