@@ -36,10 +36,24 @@ public class patternPrintingPart1 {
 //            System.out.println();
 //        }
 
-        int n=5;
+        //PATTERN 4.Solid Rhombus Pattern
+//        int n = 5;
+//        for (int row = 1; row <= n; row++) {
+//            for (int col = 1; col <= n - row; col++) {
+//                System.out.print(" ");}
+//                for (int col = 1; col <= n; col++) {
+//                    System.out.print("* ");
+//                }
+//                System.out.println();
+//            }
+
+        int n=6;
         for(int row=1;row<=n;row++){
-            for(int col=1;col<=row;col++){
-                System.out.print(" *");
+            for(int col=1;col<=n-row;col++){
+                System.out.print(" ");
+            }
+            for(int col2=1;col2<=5;col2++){
+                System.out.print("* ");
             }
             System.out.println();
         }
@@ -53,16 +67,6 @@ public class patternPrintingPart1 {
 
 
 
-        //PATTERN 4.Solid Rhombus Pattern
-//        int n = 5;
-//        for (int row = 1; row <= n; row++) {
-//            for (int col = 1; col <= n - row; col++) {
-//                System.out.print(" ");}
-//                for (int col = 1; col <= n; col++) {
-//                    System.out.print("* ");
-//                }
-//                System.out.println();
-//            }
 
         //PATTERN 5.Inverted Right Angle Triangle Pattern
 //          int n=6;
