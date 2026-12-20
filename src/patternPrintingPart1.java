@@ -1,13 +1,35 @@
 public class patternPrintingPart1 {
     public static void main(String[] args) {
         //PATTERN 1.Solid Square Pattern
-//        int n=4;
-//        for (int row=1;row<=n;row++){
-//            for (int coloumn=1;coloumn<=n;coloumn++){
-//                System.out.print("* ");
-//            }
-//            System.out.println();
-//        }
+        int n=4;
+        for (int row=1;row<=n;row++){
+            for (int coloumn=1;coloumn<=n;coloumn++){
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+        System.out.println(  );
+
+        int n1=4;
+        for(int r=1;r<=n1;r++){
+            for(int c=1;c<=n1;c++){
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
         //PATTERN 2.Solid Rectangular Pattern
 //        int n=3;
 //        for (int row=1;row<=n;row++) {
@@ -87,28 +109,16 @@ public class patternPrintingPart1 {
 //                 System.out.println();
 //                 }
 
-        int n=5;
-        for( int i=1;i<=n;i++){
-            for(int j=1;j<=n-i;j++){
-                System.out.print(" ");
-            }
-            for(int k=1;k<=i;k++){
-                System.out.print(" *");
-            }
-            System.out.println();
-        }
-
-
-
-
-
-
-
-
-
-
-
-
+//        int n=5;
+//        for( int i=1;i<=n;i++){
+//            for(int j=1;j<=n-i;j++){
+//                System.out.print(" ");
+//            }
+//            for(int k=1;k<=i;k++){
+//                System.out.print(" *");
+//            }
+//            System.out.println();
+//        }
 
 
        }
