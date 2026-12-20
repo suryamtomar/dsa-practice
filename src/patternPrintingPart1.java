@@ -1,13 +1,13 @@
 public class patternPrintingPart1 {
     public static void main(String[] args) {
         //PATTERN 1.Solid Square Pattern
-        int n=4;
-        for (int row=1;row<=n;row++){
-            for (int coloumn=1;coloumn<=n;coloumn++){
-                System.out.print("* ");
-            }
-            System.out.println();
-        }
+//        int n=4;
+//        for (int row=1;row<=n;row++){
+//            for (int coloumn=1;coloumn<=n;coloumn++){
+//                System.out.print("* ");
+//            }
+//            System.out.println();
+//        }
 
         //PATTERN 2.Solid Rectangular Pattern
 //        int n=3;
@@ -17,6 +17,22 @@ public class patternPrintingPart1 {
 //            }
 //            System.out.println();
 //        }
+//
+        int n=3;
+        for(int row=1;row<=n;row++) {
+            for(int col=1;col<=5;col++) {
+                System.out.print(" *");
+            }
+            System.out.println();
+        }
+
+
+
+
+
+
+
+
 
 //        another way to solve the problem
 //        int r=3;
