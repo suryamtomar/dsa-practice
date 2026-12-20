@@ -8,27 +8,6 @@ public class patternPrintingPart1 {
             }
             System.out.println();
         }
-        System.out.println(  );
-
-        int n1=4;
-        for(int r=1;r<=n1;r++){
-            for(int c=1;c<=n1;c++){
-                System.out.print("* ");
-            }
-            System.out.println();
-        }
-
-
-
-
-
-
-
-
-
-
-
-
 
         //PATTERN 2.Solid Rectangular Pattern
 //        int n=3;
