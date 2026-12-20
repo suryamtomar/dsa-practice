@@ -56,23 +56,6 @@ public class patternPrintingPart1 {
 //              System.out.println();
 //          }
 
-
-        int n=5;
-        for(int row=1;row<=n;row++){
-            for(int col=1;col<=n-row;col++){
-                System.out.print("* ");
-            }
-            System.out.println();
-        }
-
-
-
-
-
-
-
-
-
 //        int n=6;
 //        for(int i=1;i<=n;i++){
 //            for(int j=1;j<=n-i;j++){
@@ -92,6 +75,28 @@ public class patternPrintingPart1 {
 //                 }
 //                 System.out.println("");
 //                 }
+
+        int n=5;
+        for(int row=1;row<=n;row++){
+            for(int col=1;col<=n-row;col++){
+                System.out.print(" ");
+            }
+            for(int col1=1;col1<=row;col1++){
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+
+
+
+
+
+
+
+
+
+
+
         //PATTERN 6.Solid Pyramid Pattern
 //        int n=5;
 //             for (int row = 1; row <= n; row++) {
