@@ -20,25 +20,38 @@ public class patternPrintingPart2 {
 //        }
 //
 
-        int n=5;
-        for(int row=1;row<=n;row++){
-            for(int col=1;col<=6;col++) {
-
-
-                if (row == 1 || row == 5) {
+//        int n=5;
+//        for(int row=1;row<=n;row++){
+//            for(int col=1;col<=6;col++) {
+//
+//
+//                if (row == 1 || row == 5) {
+//                    System.out.print("*");
+//                } else {
+//                    if (col == 1 ) {
+//                        System.out.print("*");
+//                    } else if (col ==6 ) {
+//                        System.out.print("*");
+//                    }
+//                    else{
+//                        System.out.print(" ");
+//                    }
+//                }
+//            }
+//            System.out.println( );
+//        }
+        int n=4;
+        for (int row=1;row<=n;row++){
+            for(int col=1;col<=6;col++){
+                if(row==1||row==n||col==1||col==6){
                     System.out.print("*");
-                } else {
-                    if (col == 1 ) {
-                        System.out.print("*");
-                    } else if (col ==6 ) {
-                        System.out.print("*");
-                    }
-                    else{
+                }
+                else {
                         System.out.print(" ");
-                    }
+
                 }
             }
-            System.out.println( );
+            System.out.println();
         }
 
         //Pattern-2:Staircase Shape Pattern:-
