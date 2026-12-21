@@ -18,6 +18,29 @@ public class patternPrintingPart2 {
 //            }
 //            System.out.println();
 //        }
+//
+
+        int n=5;
+        for(int row=1;row<=n;row++){
+            for(int col=1;col<=6;col++) {
+
+
+                if (row == 1 || row == 5) {
+                    System.out.print("*");
+                } else {
+                    if (col == 1 ) {
+                        System.out.print("*");
+                    } else if (col ==6 ) {
+                        System.out.print("*");
+                    }
+                    else{
+                        System.out.print(" ");
+                    }
+                }
+            }
+            System.out.println( );
+        }
+
         //Pattern-2:Staircase Shape Pattern:-
 //        int n=5;
 //        for(int row=1;row<=n;row++){
@@ -100,15 +123,15 @@ public class patternPrintingPart2 {
 //                   System.out.println();
 //               }
         //Pattern-5: Solid Right-Angle Triangle Pattern But With counting up to 10 :-
-                int n=5;
-                int count=1;
-                for(int row=1;row<=n;row++){
-                for(int col=1;col<=row;col++){
-                    System.out.print(count +" ");
-                    count++;
-                }
-                System.out.println();
-                }
+//                int n=5;
+//                int count=1;
+//                for(int row=1;row<=n;row++){
+//                for(int col=1;col<=row;col++){
+//                    System.out.print(count +" ");
+//                    count++;
+//                }
+//                System.out.println();
+//                }
 
 
 

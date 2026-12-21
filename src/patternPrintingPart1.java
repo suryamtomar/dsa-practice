@@ -90,40 +90,16 @@ public class patternPrintingPart1 {
 //                 }
 //                 System.out.println();
 //                 }
-
-        int n=4;
-        for(int row=1;row<=n;row++){
-            for(int col=1;col<=row-1;col++){
-                System.out.print("  ");
+        int n=5;
+        for( int i=1;i<=n;i++){
+            for(int j=1;j<=n-i;j++){
+                System.out.print(" ");
             }
-           for(int col2=1;col2<=2*n-2*row+1;col2++){
-               System.out.print("* ");
-           }
-           System.out.println( );
+            for(int k=1;k<=i;k++){
+                System.out.print(" *");
+            }
+            System.out.println();
         }
-
-
-
-
-
-
-
-
-
-
-
-
-
-//        int n=5;
-//        for( int i=1;i<=n;i++){
-//            for(int j=1;j<=n-i;j++){
-//                System.out.print(" ");
-//            }
-//            for(int k=1;k<=i;k++){
-//                System.out.print(" *");
-//            }
-//            System.out.println();
-//        }
 
 
        }
