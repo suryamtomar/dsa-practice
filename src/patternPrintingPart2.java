@@ -167,7 +167,6 @@ public class patternPrintingPart2 {
 
 
 
-        
         //Pattern-5: Solid Right-Angle Triangle Pattern But With counting up to 10 :-
 //                int n=5;
 //                int count=1;
