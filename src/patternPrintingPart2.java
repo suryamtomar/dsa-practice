@@ -72,34 +72,23 @@ public class patternPrintingPart2 {
 //            }
 //        }
 
-
-        int n=5;
-        for(int row=1;row<=n;row++){
-            if(row==1||row==2||row==n)
-            for(int col=1;col<=row;col++){
-                {
-                    System.out.print("*");
-                }
-                }
-            }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+//        int n = 5;
+//        for (int row = 1; row <= n; row++) {
+//            if (row == 1 || row == 2 || row == n) {
+//                for (int col = 1; col <= row; col++) {
+//                    System.out.print("* ");
+//                }
+//            } else {
+//                System.out.print("* ");
+//                for (int col1 = 1; col1 <= row - 2; col1++) {
+//                    System.out.print("  ");
+//                }
+//                System.out.print("* ");
+//            }
+//
+//
+//        System.out.println();
+//    }
 
 
 
@@ -157,6 +146,61 @@ public class patternPrintingPart2 {
 //            }
 //               System.out.println();
 //           }
+        int n=5;
+        for(int row=1;row<=n;row++) {
+            //part1
+            for (int col = 1; col <= row; col++) {
+                System.out.print("* ");
+            }
+            //part2
+            for (int col = 1; col <= 2 * (n - row); col++) {
+                System.out.print("  ");
+            }
+            //part3
+            for (int col = 1; col <= row; col++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+            //part4
+
+            for(int row1=1; row1<=n+1;row1++) {
+                for (int col = 1; col <= n-row1+1; col++) {
+                    System.out.print("* ");
+                }
+               for (int col = 1; col <=2*(row1-1) ; col++) {
+                   System.out.print("  ");
+               }
+               for (int col = 1; col <=n-row1+1; col++) {
+                   System.out.print("* ");
+               }
+                System.out.println();
+            }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         //Pattern-4: Solid Right-Angle Triangle Pattern But With Numbers:-
 //               int n =5;
 //               for(int row=1;row<=n;row++){
@@ -175,6 +219,42 @@ public class patternPrintingPart2 {
 //                }
 //                System.out.println();
 //                }
+
+        //Pattern-6: Solid Right-Angle Triangle Pattern But With space in between  :-
+//           int n=5;
+//           for(int row=1;row<=n;row++){
+//               //par1 make spaces
+//               for(int col=1;col<=n-row;col++){
+//                   System.out.print("  ");
+//               }
+//               //part2 print 1st and last row
+//               if (row==1||row==n){
+//                   for(int col=1;col<=2*row-1;col++){
+//                       System.out.print("* ");
+//                   }
+//               } else  {
+//                   System.out.print("* ");
+//                   for(int col1=1;col1<=2*row-3;col1++){
+//                       System.out.print("  ");
+//                   }
+//                   System.out.print("* ");
+//               }
+//               System.out.println();
+//
+//           }
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
     }
