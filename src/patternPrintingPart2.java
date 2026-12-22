@@ -172,27 +172,27 @@ public class patternPrintingPart2 {
 
 
         //Pattern-6: Solid Right-Angle Triangle Pattern But With space in between  :-
-//           int n=5;
-//           for(int row=1;row<=n;row++){
-//               //par1 make spaces
-//               for(int col=1;col<=n-row;col++){
-//                   System.out.print("  ");
-//               }
-//               //part2 print 1st and last row
-//               if (row==1||row==n){
-//                   for(int col=1;col<=2*row-1;col++){
-//                       System.out.print("* ");
-//                   }
-//               } else  {
-//                   System.out.print("* ");
-//                   for(int col1=1;col1<=2*row-3;col1++){
-//                       System.out.print("  ");
-//                   }
-//                   System.out.print("* ");
-//               }
-//               System.out.println();
-//
-//           }
+           int n=5;
+           for(int row=1;row<=n;row++){
+               //par1 make spaces
+               for(int col=1;col<=n-row;col++){
+                   System.out.print("  ");
+               }
+               //part2 print 1st and last row
+               if (row==1||row==n){
+                   for(int col=1;col<=2*row-1;col++){
+                       System.out.print("* ");
+                   }
+               } else  {
+                   System.out.print("* ");
+                   for(int col1=1;col1<=2*row-3;col1++){
+                       System.out.print("  ");
+                   }
+                   System.out.print("* ");
+               }
+               System.out.println();
+
+           }
 
 
 
