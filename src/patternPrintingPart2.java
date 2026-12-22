@@ -146,60 +146,6 @@ public class patternPrintingPart2 {
 //            }
 //               System.out.println();
 //           }
-        int n=5;
-        for(int row=1;row<=n;row++) {
-            //part1
-            for (int col = 1; col <= row; col++) {
-                System.out.print("* ");
-            }
-            //part2
-            for (int col = 1; col <= 2 * (n - row); col++) {
-                System.out.print("  ");
-            }
-            //part3
-            for (int col = 1; col <= row; col++) {
-                System.out.print("* ");
-            }
-            System.out.println();
-        }
-            //part4
-
-            for(int row1=1; row1<=n+1;row1++) {
-                for (int col = 1; col <= n-row1+1; col++) {
-                    System.out.print("* ");
-                }
-               for (int col = 1; col <=2*(row1-1) ; col++) {
-                   System.out.print("  ");
-               }
-               for (int col = 1; col <=n-row1+1; col++) {
-                   System.out.print("* ");
-               }
-                System.out.println();
-            }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
         //Pattern-4: Solid Right-Angle Triangle Pattern But With Numbers:-
 //               int n =5;
