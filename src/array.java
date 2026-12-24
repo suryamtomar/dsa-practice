@@ -104,6 +104,35 @@ public class array {
 //        System.out.println(minValue);
 //        System.out.println(maxValue);
 
+        int[] arr={2,23,44,23,45,56,67,23,45,23,78,45,90};
+        int n=arr.length;
+        int maxValue=arr[0];
+        int minValue=arr[0];
+        for(int i=0;i<n;i++){
+            if(arr[i]>maxValue){
+                maxValue=arr[i];
+            }else if(arr[i]<minValue){
+                minValue=arr[i];
+            }
+        }
+        System.out.println(maxValue);
+        System.out.println(minValue);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
                  //2D ARRAY :-
 
 //          #Example 1-
