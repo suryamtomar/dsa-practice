@@ -25,33 +25,33 @@ public class array {
 //        }
 //
 //        #Taking input in Array:-
-        int[]arr=new int[5];
-        Scanner sc=new Scanner(System.in);
-        int n=arr.length;
-//        input:-
-        for(int i=0;i<n;i++){
-            System.out.println("enter the element no."+i);
-            arr[i]=sc.nextInt();
-        }
-//        print :-
-        System.out.println("your array contains:");
-        for(int val:arr){
-            System.out.println(val);
-        }
+//        int[]arr=new int[5];
+//        Scanner sc=new Scanner(System.in);
+//        int n=arr.length;
+////        input:-
+//        for(int i=0;i<n;i++){
+//            System.out.println("enter the element no."+i);
+//            arr[i]=sc.nextInt();
+//        }
+////        print :-
+//        System.out.println("your array contains:");
+//        for(int val:arr){
+//            System.out.println(val);
+//        }
 //
 
 
 
                //#practice:-
 //
-//        int[]arr={10,34,54,3223,243};
-//        int n=arr.length;
-//        for(int i=0;i<=n-1;i++){
-//            System.out.println(arr[i]);
-//        }
-//        for(int val:arr){
-//            System.out.println(val+" ");
-//        }
+        int[]arr={10,34,54,3223,243};
+        int n=arr.length;
+        for(int i=0;i<=n-1;i++){
+            System.out.println(arr[i]);
+        }
+        for(int val:arr){
+            System.out.println(val+" ");
+        }
         //#practice Problem 1:-
 
 //            int[]arr={10,20,30,40,50,60,70,80,90,100};
