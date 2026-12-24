@@ -14,30 +14,30 @@ public class array {
 //        System.out.println(" value at 2th  index is  "+brr[2]);
 //        System.out.println(" value at 3th  index is  "+brr[3]);
 ////     using for loop
-              int n=brr.length;
-        System.out.println("using for loop :");
-                for(int i=0;i<=n-1;i++){
-            System.out.println(brr[i]);
-        }
-//     using for-each loop
-        System.out.println("using for-each loop :");
-        for (int value : brr) {
-            System.out.println(value);
-        }
+//              int n=brr.length;
+//        System.out.println("using for loop :");
+//                for(int i=0;i<=n-1;i++){
+//            System.out.println(brr[i]);
+//        }
+////     using for-each loop
+//        System.out.println("using for-each loop :");
+//        for (int value : brr) {
+//            System.out.println(value);
+//        }
 //
 //        #Taking input in Array:-
-//        int[]arr=new int[5];
-//        Scanner sc=new Scanner(System.in);
-//        int n=arr.length;
-//        for(int i=0;i<n;i++)
-//        {
-//            System.out.println("enter the element no."+i);
-//            arr[i]=sc.nextInt();
-//        }
-//        System.out.println("your array contains:");
-//        for(int val:arr){
-//            System.out.println(val);
-//        }
+        int[]arr=new int[5];
+        Scanner sc=new Scanner(System.in);
+        int n=arr.length;
+        for(int i=0;i<n;i++)
+        {
+            System.out.println("enter the element no."+i);
+            arr[i]=sc.nextInt();
+        }
+        System.out.println("your array contains:");
+        for(int val:arr){
+            System.out.println(val);
+        }
 //
                //#practice:-
 //
