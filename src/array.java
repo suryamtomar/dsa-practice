@@ -7,8 +7,7 @@ public class array {
 ////        allocation
 //        arr = new int [10];
 //        initialization
-        int[] brr = {100, 209, 390, 567, 678};
-
+//        int[] brr = {100, 209, 390, 567, 678};
 //        System.out.println(" value at 0th  index is  "+brr[0]);
 //        System.out.println(" value at 1th  index is  "+brr[1]);
 //        System.out.println(" value at 2th  index is  "+brr[2]);
@@ -40,7 +39,7 @@ public class array {
 //        }
 //
 
-        int arr[]=new int[10];
+        int[] arr =new int[10];
         Scanner sc=new Scanner(System.in);
         int n=arr.length;
         for(int i=0;i<n;i++){
