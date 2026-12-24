@@ -1,4 +1,4 @@
-//import java.util.Scanner;
+import java.util.Scanner;
 
 public class array {
     public static void main(String[] args) {
@@ -9,16 +9,21 @@ public class array {
 //        initialization
         int[] brr = {100, 209, 390, 567, 678};
 
-        System.out.println(" value at 0th  index is  "+brr[0]);
-        System.out.println(" value at 1th  index is  "+brr[1]);
-        System.out.println(" value at 2th  index is  "+brr[2]);
-        System.out.println(" value at 3th  index is  "+brr[3]);
-//     using for loop
+//        System.out.println(" value at 0th  index is  "+brr[0]);
+//        System.out.println(" value at 1th  index is  "+brr[1]);
+//        System.out.println(" value at 2th  index is  "+brr[2]);
+//        System.out.println(" value at 3th  index is  "+brr[3]);
+////     using for loop
               int n=brr.length;
+        System.out.println("using for loop :");
                 for(int i=0;i<=n-1;i++){
             System.out.println(brr[i]);
         }
 //     using for-each loop
+        System.out.println("using for-each loop :");
+        for (int value : brr) {
+            System.out.println(value);
+        }
 //
 //        #Taking input in Array:-
 //        int[]arr=new int[5];
