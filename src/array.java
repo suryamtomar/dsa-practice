@@ -44,14 +44,39 @@ public class array {
 
                //#practice:-
 //
-        int[]arr={10,34,54,3223,243};
+//        int[]arr={10,34,54,3223,243};
+//        int n=arr.length;
+//        for(int i=0;i<=n-1;i++){
+//            System.out.println(arr[i]);
+//        }
+//        for(int val:arr){
+//            System.out.println(val+" ");
+//        }
+
+
+        int arr[]={12,23,24,14,132,42,24};
         int n=arr.length;
-        for(int i=0;i<=n-1;i++){
-            System.out.println(arr[i]);
+        int sum=0;
+        for(int i=0;i<n-1;i++){
+           int value=arr[i];
+           sum=sum+value;
+
+            System.out.println("sum of all value is: "+sum);
         }
-        for(int val:arr){
-            System.out.println(val+" ");
-        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         //#practice Problem 1:-
 
 //            int[]arr={10,20,30,40,50,60,70,80,90,100};
