@@ -26,19 +26,46 @@ public class array {
 //        }
 //
 //        #Taking input in Array:-
-        int[]arr=new int[5];
+//        int[]arr=new int[5];
+//        Scanner sc=new Scanner(System.in);
+//        int n=arr.length;
+//        for(int i=0;i<n;i++)
+//        {
+//            System.out.println("enter the element no."+i);
+//            arr[i]=sc.nextInt();
+//        }
+//        System.out.println("your array contains:");
+//        for(int val:arr){
+//            System.out.println(val);
+//        }
+//
+
+        int arr[]=new int[10];
         Scanner sc=new Scanner(System.in);
         int n=arr.length;
-        for(int i=0;i<n;i++)
-        {
+        for(int i=0;i<n;i++){
             System.out.println("enter the element no."+i);
             arr[i]=sc.nextInt();
         }
-        System.out.println("your array contains:");
-        for(int val:arr){
-            System.out.println(val);
+        System.out.println("your array contains: ");
+        for(int value:arr){
+            System.out.println(value+" ");
         }
-//
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
                //#practice:-
 //
 //        int[]arr={10,34,54,3223,243};
