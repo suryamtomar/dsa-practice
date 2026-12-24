@@ -104,36 +104,16 @@ public class array {
 //        System.out.println(minValue);
 //        System.out.println(maxValue);
 
-        int[] arr={22,23,44,23,45,56,67,23,45,23,2,78,45,90};
-        int maxValue=arr[0];
-        int minValue=arr[0];
-        for(int j:arr){
-            if(j>maxValue){
-                maxValue=j;
-            }else if(j<minValue){
-                minValue=j;
-            }
-        }
-        System.out.println(maxValue);
-        System.out.println(minValue);
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-                 //2D ARRAY :-
-
+                 //2D ARRAY :-it's an array of array's..
+////declaration:
+//        int[][] matrix;
+//////allocation:
+//        matrix= new int[3][4];
+////initialization:
+//        int[][]matrix2=new int[3][3];
+//             //or another way to initialize by providing value's...
+        int[][] matrix2={{1,2,3},{4,5,6},{7,8,9}};
+        System.out.println(matrix2[1][1]);
 //          #Example 1-
 
 
