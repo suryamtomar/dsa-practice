@@ -105,7 +105,6 @@ public class array {
 //        System.out.println(maxValue);
 
         int[] arr={22,23,44,23,45,56,67,23,45,23,2,78,45,90};
-        int n=arr.length;
         int maxValue=arr[0];
         int minValue=arr[0];
         for(int j:arr){
