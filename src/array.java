@@ -8,15 +8,16 @@ public class array {
 //        arr = new int [10];
 //        initialization
         int[] brr = {100, 209, 390, 567, 678};
-        int n=brr.length;
+
         System.out.println(" value at 0th  index is  "+brr[0]);
         System.out.println(" value at 1th  index is  "+brr[1]);
         System.out.println(" value at 2th  index is  "+brr[2]);
         System.out.println(" value at 3th  index is  "+brr[3]);
 //     using for loop
-//                for(int i=0;i<=n-1;i++){
-//            System.out.println(brr[i]);
-//        }
+              int n=brr.length;
+                for(int i=0;i<=n-1;i++){
+            System.out.println(brr[i]);
+        }
 //     using for-each loop
 //
 //        #Taking input in Array:-
