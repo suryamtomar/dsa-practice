@@ -54,16 +54,16 @@ public class array {
 //        }
 
 
-        int arr[]={12,23,24,14,132,42,24};
+        int arr[]={2,2,2,2,2,2,2,2 };
         int n=arr.length;
-        int sum=0;
-        for(int i=0;i<n-1;i++){
+        int mul=1;
+        for(int i=0;i<n;i++){
            int value=arr[i];
-           sum=sum+value;
+           mul=mul*value;
 
 
         }
-        System.out.println("sum of all value is: "+sum);
+        System.out.println("multiplactaion of all value is: "+mul);
 
 
 
