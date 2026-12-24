@@ -3,16 +3,16 @@
 public class array {
     public static void main(String[] args) {
 //   declaration;
-//        int  arr [];
+        int  arr [];
 //        allocation
-//        arr = new int [10];
+        arr = new int [10];
 //        initialization
-//        int[] brr = {100, 209, 390, 567, 678};
-//        int n=brr.length;
+        int[] brr = {100, 209, 390, 567, 678};
+        int n=brr.length;
 //     using for loop
-        //        for(int i=0;i<=n-1;i++){
-//            System.out.println(brr[i]);
-//        }
+                for(int i=0;i<=n-1;i++){
+            System.out.println(brr[i]);
+        }
 //     using for-each loop
 //
 //        #Taking input in Array:-
@@ -193,16 +193,16 @@ public class array {
 //
 
 //           #practice Problem 4 in 2D Array:-
-        int [][] arr={{1,2,3},{-3,41,33}};
-        int minValue=arr[0][0];
-        for (int[] ints : arr) {
-            for (int anInt : ints) {
-                if (anInt < minValue) {
-                    minValue = anInt;
-                }
-            }
-        }
-        System.out.println(minValue);
+//        int [][] arr={{1,2,3},{-3,41,33}};
+//        int minValue=arr[0][0];
+//        for (int[] ints : arr) {
+//            for (int anInt : ints) {
+//                if (anInt < minValue) {
+//                    minValue = anInt;
+//                }
+//            }
+//        }
+//        System.out.println(minValue);
 
 
 
