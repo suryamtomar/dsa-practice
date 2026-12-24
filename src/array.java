@@ -53,31 +53,6 @@ public class array {
 //            System.out.println(val+" ");
 //        }
 
-
-        int arr[]={2,2,2,2,2,2,2,2 };
-        int n=arr.length;
-        int mul=1;
-        for(int i=0;i<n;i++){
-           int value=arr[i];
-           mul=mul*value;
-
-
-        }
-        System.out.println("multiplactaion of all value is: "+mul);
-
-
-
-
-
-
-
-
-
-
-
-
-
-
         //#practice Problem 1:-
 
 //            int[]arr={10,20,30,40,50,60,70,80,90,100};
@@ -99,17 +74,17 @@ public class array {
 //        System.out.println(mul);
 
         //#practice Problem 3:Find max value in array:-
-//         int [] arr={1,2,3,4,5,6,6,7,8,9,11};
-//         int n=arr.length;
-//         int maxValue=arr[0];
-////         compare max value ko arr k hr 1 element k sath :-
-//         for(int i=0;i<n;i++){
-//           if ( arr[i]>maxValue){
-//               maxValue=arr[i];
-//           }
-//
-//         }
-//        System.out.println(maxValue);
+         int [] arr={1,2,3,4,5,6,6,7,8,9,11};
+         int n=arr.length;
+         int maxValue=arr[0];
+//         compare max value ko arr k hr 1 element k sath :-
+         for(int i=0;i<n;i++){
+           if ( arr[i]>maxValue){
+               maxValue=arr[i];
+           }
+
+         }
+        System.out.println(maxValue);
 //
         //#practice Problem 5:Find min and max value in array:-
 //        int[] arr={30,40,50,60,68,38,3345,23,-34};
