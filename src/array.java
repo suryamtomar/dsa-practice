@@ -87,28 +87,6 @@ public class array {
 //        System.out.println(maxValue);
 //
 
-int arr[]={2,23,32,3,42,56,5,89};
-int n=arr.length;
-int max=arr[0];
-for(int i=0;i<n;i++){
-    if(arr[i]>max){
-        //update max value
-        max=arr[i];
-    }
-
-}
-        System.out.println(max);
-
-
-
-
-
-
-
-
-
-
-
 
         //#practice Problem 5:Find min and max value in array:-
 //        int[] arr={30,40,50,60,68,38,3345,23,-34};
