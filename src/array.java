@@ -61,8 +61,9 @@ public class array {
            int value=arr[i];
            sum=sum+value;
 
-            System.out.println("sum of all value is: "+sum);
+
         }
+        System.out.println("sum of all value is: "+sum);
 
 
 
