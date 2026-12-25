@@ -116,7 +116,7 @@ public class array {
 //        System.out.println(matrix2[1][1]);
 //          #Example 1-
         int[][] arr={
-                    {1,2,3},
+                    {1,7,3},
                     {4,5,6},
                     {7,8,9}
                     };
