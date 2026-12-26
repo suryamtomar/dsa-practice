@@ -131,23 +131,15 @@ public class array {
 //        }
 //          #Example 1.1-to print any value in rows and column without
 //          caring about column length and these type of array is called jacked array .....
-           int [][] arr={
-                             {1,2},
-                             {1,2,3},
-                             {1,2,3,4},
-                             {1,2,3,4,5},
-                             {1,2,3,4},
-                             {1,2,3},
-                             {1,2}
-                         };
-        int rowLength=arr.length;
-        for(int rowIndex=0;rowIndex<rowLength;rowIndex++){
-            int colLength=arr[rowIndex].length;
-            for(int colIndex=0;colIndex<colLength;colIndex++){
-                System.out.print(arr[rowIndex][colIndex]+" ");
-            }
-            System.out.println();
-        }
+//           int [][] arr={
+//                             {1,2},
+//                             {1,2,3},
+//                             {1,2,3,4},
+//                             {1,2,3,4,5},
+//                             {1,2,3,4},
+//                             {1,2,3},
+//                             {1,2}
+//                         };
 
 ////            int rowLength=arr.length;
 //
@@ -163,21 +155,32 @@ public class array {
 //                 }
 //               System.out.println();
 //             }
-//          #Example 2-
-//        int[][] arr={
-//                     {1,2},
-//                     {3,4},
-//                     {5,6},
-//                     {7,8}
-//                     };
+////                            OR
+////                   another way or writing the same code...
 //        int rowLength=arr.length;
-//        int  colLength=arr[0].length;
-//        for(int rowIndex=0;rowIndex<=rowLength-1;rowIndex++){
-//            for(int colIndex=0;colIndex<=colLength-1;colIndex++){
-//                System.out.print(arr[rowIndex][colIndex]+" ");
+//        for (int[] ints : arr) {
+//            int colLength = ints.length;
+//            for (int anInt : ints) {
+//                System.out.print(anInt + " ");
 //            }
 //            System.out.println();
 //        }
+
+//          #Example 2-
+        int[][] arr={
+                     {1,2},
+                     {3,4},
+                     {5,6},
+                     {7,8}
+                     };
+        int rowLength=arr.length;
+        int  colLength=arr[0].length;
+        for(int rowIndex=0;rowIndex<=rowLength-1;rowIndex++){
+            for(int colIndex=0;colIndex<=colLength-1;colIndex++){
+                System.out.print(arr[rowIndex][colIndex]+" ");
+            }
+            System.out.println();
+        }
              //Or
 //        for(int rowIndex=0;rowIndex<=arr.length-1;rowIndex++){
 //            for(int colIndex=0;colIndex<=arr[rowIndex].length-1;colIndex++){
