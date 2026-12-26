@@ -1,19 +1,52 @@
 import java.util.Scanner;
+////string is a sequence of multiple character's. when multiples character's
+// combines to form a word that particular word is called a string.
+
+    ////there are two ways to create a string ...
+    /// first is
+    /// String str="suryam";
+    /// second is
+    /// String str=new String("suryam");
 
 public class string {
     public static void main(String[] args) {
-        String firstName="SURYAM";
-        String lastName=new String("TOMAR");
-//        Basic operation in string:-
-        System.out.println(firstName+" "+lastName);
-//        It compares both First and Last name:-
-        System.out.println(firstName.compareTo(lastName));
-//        It is used for printing the length of string:-
-        System.out.println(firstName.length());
-//        It is use for printing the single character of any  string:-
-        System.out.println(firstName.charAt(2));
-
-//        Taking input in string:-
+//        String firstName="SURYAM";
+//        String lastName=new String("TOMAR");
+////        Basic operation in string:-
+//        System.out.println(firstName+" "+lastName);
+////        It compares both First and Last name:-
+//        System.out.println(firstName.compareTo(lastName));
+////        It is used for printing the length of string:-
+//        System.out.println(firstName.length());
+////        It is use for printing the single character of any  string:-
+//        System.out.println(firstName.charAt(2));
+//////       comparing strings:-
+//                there are two-way's to compare strings in java :1
+////                1 .equals()
+//                String sr1="bunty";
+//                String sr2=new String("bunty");
+//                if (sr1.equals(sr2)){
+//                    System.out.println("both strings are equal");
+//                }else{
+//                    System.out.println("both strings are not equal");
+//                }
+//
+////                2 .equalsIgnorecase()
+//                String str1="bunty";
+//                String str2=new String("BUNTY");
+//                if (sr1.equals(sr2)){
+//                    System.out.println("both strings are equal");
+//                }else{
+//                    System.out.println("both strings are not equal");
+//                }
+////       Taking input in string:-
+//        there are two ways to take input in string
+////        1st is sc.next(); this only used to print 1st word of a sentance  before space  only..
+//        Scanner sc=new Scanner(System.in);
+//        System.out.println("Provide the string content: ");
+//        String str=sc.next();
+//        System.out.println("Value: "+str);
+////      2nd is sc.nextLine(); this can  print whole line
 //        Scanner sc = new Scanner(System.in);
 //        System.out.println("Enter a string: ");
 //        String str = sc.nextLine();
@@ -40,9 +73,18 @@ public class string {
 
 
 // Practice question's:-
-//        #1 Print each character of the string....
-//        String name ="suryam";
-
+        String firstName="Suryam";
+        String secondName="Tomar";
+        String thirdName=" ";
+        System.out.println(firstName.length()+" "+secondName.length());
+        System.out.println(firstName.charAt(2));
+        System.out.println(secondName.substring(0,3));
+        System.out.println(firstName.contains(secondName));
+        System.out.println(thirdName.length());
+        //empty-> length=0
+        System.out.println(thirdName.isEmpty());
+        //blank ->empty or sirf string spaces ho
+        System.out.println(thirdName.isBlank());
 
 
     }
