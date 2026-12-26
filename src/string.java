@@ -74,7 +74,7 @@ public class string {
 
 // Practice question's:-
         String firstName="Suryam";
-        String secondName="Tomar";
+        String secondName="Toma";
         String thirdName=" ";
         System.out.println(firstName.length()+" "+secondName.length());
         System.out.println(firstName.charAt(2));
