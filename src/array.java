@@ -114,7 +114,8 @@ public class array {
 //             //or another way to initialize by providing value's...
 //        int[][] matrix2={{1,2,3},{4,5,6},{7,8,9}};
 //        System.out.println(matrix2[1][1]);
-//          #Example 1-
+//          #Example 1-it used to print the value of row when only
+//          if column length are also same......
         int[][] arr={
                     {1,2,3},
                     {4,5,6},
@@ -128,24 +129,8 @@ public class array {
             }
             System.out.println();
         }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+//          #Example 1.1-to print any value in rows and column without
+//          caring about column length and these type of array is called jacked array .....
 //           int [][] arr={
 //                             {1,2},
 //                             {1,2,3},
@@ -155,6 +140,25 @@ public class array {
 //                             {1,2,3},
 //                             {1,2}
 //                         };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ////            int rowLength=arr.length;
 //
 //
