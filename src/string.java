@@ -73,10 +73,10 @@ public class string {
 
 
 // Practice question's:-
-        String firstName="Suryam";
+        String firstName="Suryam is a good boy";
         String secondName="TOMAR";
         String thirdName=" ";
-        String fourthName="    suryam  ";
+        String fourthName="   suryam  ";
         System.out.println(firstName.length()+" "+secondName.length());
         System.out.println(firstName.charAt(2));
         System.out.println(secondName.substring(0,3));
@@ -90,6 +90,9 @@ public class string {
         System.out.println(fourthName);
         System.out.println(firstName.toUpperCase());
         System.out.println(secondName.toLowerCase());
+        System.out.println(firstName.startsWith("is"));
+        System.out.println(firstName.endsWith("boy"));
+
 
 
 
