@@ -74,8 +74,9 @@ public class string {
 
 // Practice question's:-
         String firstName="Suryam";
-        String secondName="Tomar";
+        String secondName="TOMAR";
         String thirdName=" ";
+        String fourthName="    suryam  ";
         System.out.println(firstName.length()+" "+secondName.length());
         System.out.println(firstName.charAt(2));
         System.out.println(secondName.substring(0,3));
@@ -85,6 +86,12 @@ public class string {
         System.out.println(thirdName.isEmpty());
         //blank ->empty or sirf string spaces ho
         System.out.println(thirdName.isBlank());
+        System.out.println(fourthName.trim());
+        System.out.println(fourthName);
+        System.out.println(firstName.toUpperCase());
+        System.out.println(secondName.toLowerCase());
+
+
 
 
     }
