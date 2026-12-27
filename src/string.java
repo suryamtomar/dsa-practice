@@ -76,7 +76,7 @@ public class string {
         String firstName="Suryam";
         String secondName="TOMAR";
         String thirdName=" ";
-        String fourthName="    suryam  ";
+        String fourthName="   suryam  ";
         System.out.println(firstName.length()+" "+secondName.length());
         System.out.println(firstName.charAt(2));
         System.out.println(secondName.substring(0,3));
