@@ -130,7 +130,7 @@ public class string {
           char ch=str.charAt(i);
           System.out.println(ch);
       }
-      //problem2 count length of string without using length();
+
 
 
 
