@@ -95,6 +95,16 @@ public class string {
 
 
 
+//        using valueoff to add string to integer value
+
+        int num =1125;
+        String str=String.valueOf(num);
+        System.out.println(str);
+        System.out.println(num+1);
+        System.out.println(str+1);
+
+
+
 
 
     }
