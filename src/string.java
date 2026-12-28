@@ -72,55 +72,69 @@ public class string {
 //        System.out.println(name);
 
 
-// Practice question's:-
-        String firstName="Suryam is a good boy";
-        String secondName="TOMAR";
-        String thirdName=" ";
-        String fourthName="    suryam  ";
-        System.out.println(firstName.length()+" "+secondName.length());
-        System.out.println(firstName.charAt(2));
-        System.out.println(secondName.substring(0,3));
-        System.out.println(firstName.contains(secondName));
-        System.out.println(thirdName.length());
-        //empty-> length=0
-        System.out.println(thirdName.isEmpty());
-        //blank ->empty or sirf string spaces ho
-        System.out.println(thirdName.isBlank());
-        System.out.println(fourthName.trim());
-        System.out.println(fourthName);
-        System.out.println(firstName.toUpperCase());
-        System.out.println(secondName.toLowerCase());
-        System.out.println(firstName.startsWith("is"));
-        System.out.println(firstName.endsWith("boy"));
+//// Practice question's:-
+//        String firstName="Suryam is a good boy";
+//        String secondName="TOMAR";
+//        String thirdName=" ";
+//        String fourthName="    suryam  ";
+//        System.out.println(firstName.length()+" "+secondName.length());
+//        System.out.println(firstName.charAt(2));
+//        System.out.println(secondName.substring(0,3));
+//        System.out.println(firstName.contains(secondName));
+//        System.out.println(thirdName.length());
+//        //empty-> length=0
+//        System.out.println(thirdName.isEmpty());
+//        //blank ->empty or sirf string spaces ho
+//        System.out.println(thirdName.isBlank());
+//        System.out.println(fourthName.trim());
+//        System.out.println(fourthName);
+//        System.out.println(firstName.toUpperCase());
+//        System.out.println(secondName.toLowerCase());
+//        System.out.println(firstName.startsWith("is"));
+//        System.out.println(firstName.endsWith("boy"));
+//
+//
+//
+////        using valueoff to add string to integer value
+//
+//        int num =1125;
+//        String str=String.valueOf(num);
+//        System.out.println(str);
+//        System.out.println(num+1);
+//        System.out.println(str+1);
+//
+////        convert string value into character array
+//        String name ="Bunty";
+//        char[] crr = name.toCharArray();
+//        //print the crr array
+//        for(char cr:crr){
+//            System.out.println("Value of char: "+cr);
+//        }
+//
+////        using split method to break the String in pieces
+//        String yoo="My Name is Suryam Tomar ";
+//        String [] yrr=yoo.split(" ");
+//        for(String yr:yrr){
+//            System.out.println("Value of yr: "+yr);
+//        }
+////         using replace method to convert new character in old character
+//        String str2="hello";
+//        str2=str2.replace("h","H");
+//        System.out.println(str2);
 
-
-
-//        using valueoff to add string to integer value
-
-        int num =1125;
-        String str=String.valueOf(num);
+//        practice:-
+        //problem1 print each character of the String..
+        String str="love";
+        int n=str.length();
+      for(int i=0;i<n;i++){
+          char ch=str.charAt(i);
+          System.out.println(ch);
+      }
         System.out.println(str);
-        System.out.println(num+1);
-        System.out.println(str+1);
 
-//        convert string value into character array
-        String name ="Bunty";
-        char[] crr = name.toCharArray();
-        //print the crr array
-        for(char cr:crr){
-            System.out.println("Value of char: "+cr);
-        }
 
-//        using split method to break the String in pieces
-        String yoo="My Name is Suryam Tomar ";
-        String [] yrr=yoo.split(" ");
-        for(String yr:yrr){
-            System.out.println("Value of yr: "+yr);
-        }
-//         using replace method to convert new character in old character
-        String str2="hello";
-        str2.replace("h","H");
-        System.out.println(str2);
+
+
 
 
 
