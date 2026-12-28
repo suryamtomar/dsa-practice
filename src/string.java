@@ -112,7 +112,7 @@ public class string {
         }
 
 //        using split method to break the String in pieces
-        String yoo="My Name is Suryam Tomar";
+        String yoo="My Name is Suryam Tomar ";
         String [] yrr=yoo.split(" ");
         for(String yr:yrr){
             System.out.println("Value of yr: "+yr);
