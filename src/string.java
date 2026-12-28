@@ -103,6 +103,20 @@ public class string {
         System.out.println(num+1);
         System.out.println(str+1);
 
+//        convert string value into character array
+        String name ="Bunty";
+        char[] crr = name.toCharArray();
+        //print the crr array
+        for(char cr:crr){
+            System.out.println("Value of char: "+cr);
+        }
+
+//        using split method to break the String in pieces
+        String yoo="My Name is Suryam Tomar";
+        String [] yrr=yoo.split(" ");
+        for(String yr:yrr){
+            System.out.println("Value of yr: "+yr);
+        }
 
 
 
