@@ -117,7 +117,10 @@ public class string {
         for(String yr:yrr){
             System.out.println("Value of yr: "+yr);
         }
-//         using replace method to convert new character in old character 
+//         using replace method to convert new character in old character
+        String str2="hello";
+        str2.replace("h","H");
+        System.out.println(str2);
 
 
 
