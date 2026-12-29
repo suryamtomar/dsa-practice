@@ -39,6 +39,59 @@ public class basicMaths {
 
     /// /problem 3
     //sum of digits of a number
+//    public static int  sumOfDigits(int num) {
+//    int sum = 0;
+//    while(num!=0){
+//        int digit = num%10;
+//       sum+=digit;
+//        num=num/10;
+//    }
+//    return sum;
+//}
+//    public static void main(String[] args) {
+//    int num =531274;
+//    int ans =sumOfDigits(num);
+//    System.out.println(ans);
+//
+//    }
 
+    /// /problem 4
+    //reverse a number
 
+    public static int  reverseANumber(int num) {
+   int sum=0;
+        while(num!=0){
+            int digit = num%10;
+            sum =sum*10+ digit ;
+            num=num/10;
+        }
+        return sum;
+    }
+//    public static void main(String[] args) {
+//        int num =531274;
+//        int ans =reverseANumber(num);
+//        System.out.println(ans);
+//
+//    }
+
+    /// /problem 5
+    //Palindrome number
+//    means if the number will be 1221 the it will be palindrome if i read it from right it is same
+//    if i read it from left then also it will be same
+       public static boolean isPalindrome(int num) {
+
+           int reversedNumber = reverseANumber(num);
+           int originalNumber = num;
+           if (reversedNumber == originalNumber) {
+               return true;
+           } else {
+               return false;
+           }
+       }
+
+    public static void main(String[] args) {
+       boolean ans=isPalindrome(12221);
+       System.out.println(ans);
+
+    }
 }
