@@ -90,7 +90,7 @@ public class basicMaths {
        }
 
     public static void main(String[] args) {
-       boolean ans=isPalindrome(1221);
+       boolean ans=isPalindrome(12221);
        System.out.println(ans);
 
     }
