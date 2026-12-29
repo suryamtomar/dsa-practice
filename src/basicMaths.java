@@ -27,7 +27,7 @@ public static int  countDigits(int num) {
     return count;
 }
     public static void main(String[] args) {
-    int num =53127;
+    int num =531274;
     int ans =countDigits(num);
     System.out.println(ans);
 
