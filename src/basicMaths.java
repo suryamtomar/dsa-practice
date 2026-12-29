@@ -39,20 +39,5 @@ public class basicMaths {
 
     /// /problem 3
     //
-    public static int countNumber(int num) {
-        int count=0;
-        while (num != 0) {
-            int digit = num % 10;
-                count++;
-               num = num/10;
 
-        }
-        return count;
-    }
-
-    public static void main(String[] args) {
-        int num=512334;
-        int answer=countNumber(num);
-        System.out.println(answer);
-    }
 }
