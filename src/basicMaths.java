@@ -100,4 +100,5 @@ public class basicMaths {
     /// /problem 6
     //check whether the number is prime or not
 
+
 }
