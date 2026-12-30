@@ -83,8 +83,10 @@ public class basicMaths {
            int reversedNumber = reverseANumber(num);
            int originalNumber = num;
            if (reversedNumber == originalNumber) {
+               System.out.println("The given number is a palindrome.");
                return true;
            } else {
+               System.out.println("The given number is not a palindrome.");
                return false;
            }
        }
