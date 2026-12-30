@@ -107,7 +107,6 @@ public class basicMaths {
         }
         return true;
     }
-
     public static void main(String[] args) {
       int num=11;
         System.out.println(isPrimeOrNot(num));
