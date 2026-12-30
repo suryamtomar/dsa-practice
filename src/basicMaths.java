@@ -75,25 +75,29 @@ public class basicMaths {
 //    }
 
     /// /problem 5
-    //Palindrome number
-//    means if the number will be 1221 the it will be palindrome if i read it from right it is same
-//    if i read it from left then also it will be same
-       public static boolean isPalindrome(int num) {
+//    //Palindrome number
+////    means if the number will be 1221 the it will be palindrome if i read it from right it is same
+////    if i read it from left then also it will be same
+//       public static boolean isPalindrome(int num) {
+//
+//           int reversedNumber = reverseANumber(num);
+//           int originalNumber = num;
+//           if (reversedNumber == originalNumber) {
+//               System.out.println("The given number is a palindrome.");
+//               return true;
+//           } else {
+//               System.out.println("The given number is not a palindrome.");
+//               return false;
+//           }
+//       }
+//
+//    public static void main(String[] args) {
+//       boolean ans=isPalindrome(1221);
+//       System.out.println(ans);
+//    }
 
-           int reversedNumber = reverseANumber(num);
-           int originalNumber = num;
-           if (reversedNumber == originalNumber) {
-               System.out.println("The given number is a palindrome.");
-               return true;
-           } else {
-               System.out.println("The given number is not a palindrome.");
-               return false;
-           }
-       }
 
-    public static void main(String[] args) {
-       boolean ans=isPalindrome(1221);
-       System.out.println(ans);
+    /// /problem 6
+    //check whether the number is prime or not
 
-    }
 }
