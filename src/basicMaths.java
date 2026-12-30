@@ -99,6 +99,20 @@ public class basicMaths {
 
     /// /problem 6
     //check whether the number is prime or not
+    public static boolean isPrimeOrNot(int num) {
+        for (int i = 2; i < num; i++) {
+            if (num % i == 0) {
+                return false;
+            }
 
+        }
+
+        return true;
+    }
+
+    public static void main(String[] args) {
+      int num=11;
+        System.out.println(isPrimeOrNot(num));
+    }
 
 }
