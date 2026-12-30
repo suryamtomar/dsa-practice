@@ -113,4 +113,5 @@ public class basicMaths {
         System.out.println(isPrimeOrNot(num));
     }
 
+
 }
