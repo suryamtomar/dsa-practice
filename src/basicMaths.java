@@ -148,13 +148,15 @@ public class basicMaths {
         //gcd(18,12)=6;
         int product = a*b;
         //product(a,b)=216
-        int LCM =product / GCD;
+        int lcm =product/GCD;
         //216/6
-        return LCM;
+        return lcm;
     }
 
     public static void main(String[] args) {
         System.out.println(getLcm(18,12));
     }
+    /// /problem 9
+    //Armstrong numbe
 
 }
