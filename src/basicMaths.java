@@ -123,19 +123,19 @@ public class basicMaths {
 
     /// /problem 7
 //    //GCD of a number greatest common divisor of a number or hcf
-//    static int getGCD(int a,int b){
-//        //gcd(a,b)=gcd(b,a%b);
-//        while(b!=0) {
-//            int oldValueOfb = b;
-//            b=a%b;
-//            a=oldValueOfb;
-//        }
-//        //jb mera b 0 hoga tb, a ki place pr gcd milega
-//        int ans=a;
-//        return ans;
-//
-//
-//    }
+    static int getGCD(int a,int b){
+        //gcd(a,b)=gcd(b,a%b);
+        while(b!=0) {
+            int oldValueOfb = b;
+            b=a%b;
+            a=oldValueOfb;
+        }
+        //jb mera b 0 hoga tb, a ki place pr gcd milega
+        int ans=a;
+        return ans;
+
+
+    }
 //
 //    public static void main(String[] args) {
 //        System.out.println( getGCD(18,12));
@@ -152,5 +152,9 @@ public class basicMaths {
         //216/6
         return LCM;
     }
-    psvm
+
+    public static void main(String[] args) {
+        System.out.println(getLcm(18,12));
+    }
+
 }
