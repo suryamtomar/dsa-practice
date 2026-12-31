@@ -58,15 +58,15 @@ public class basicMaths {
     /// /problem 4
     //reverse a number
 
-    public static int  reverseANumber(int num) {
-   int sum=0;
-        while(num!=0){
-            int digit = num%10;
-            sum =sum*10+ digit ;
-            num=num/10;
-        }
-        return sum;
-    }
+//    public static int  reverseANumber(int num) {
+//   int sum=0;
+//        while(num!=0){
+//            int digit = num%10;
+//            sum =sum*10+ digit ;
+//            num=num/10;
+//        }
+//        return sum;
+//    }
 //    public static void main(String[] args) {
 //        int num =531274;
 //        int ans =reverseANumber(num);
@@ -99,17 +99,46 @@ public class basicMaths {
 
     /// /problem 6
     //check whether the number is prime or not
-    public static boolean isPrimeOrNot(int num) {
-        for (int i = 2; i < num; i++) {
-            if (num % i == 0) {
-                return false;
-            }
+//    public static boolean isPrimeOrNot(int num) {
+//        for (int i=2;i*i<=num;i++) {
+//            if (num%i==0) {
+//                return false;
+//            }
+//        }
+////        for (int i = 2; i < num; i++) {
+////            if (num % i == 0) {
+////                return false;
+////            }
+////        }
+////        yaha tabhi pohch paoge, jb loop se bahar niklo ge
+////        or loop se bahar tb niklo ge jb kabhi bhe reminder main zero na aaye
+////         or agr kabhi zero ni aaya it means its a prime number return true
+//        return true;
+//    }
+//    public static void main(String[] args) {
+//      int num=23;
+//        System.out.println(isPrimeOrNot(num));
+//    }
+
+
+    /// /problem 7
+    //GCD of a number greatest common divisor of a number or hcf
+    static int getGCD(int a,int b){
+        //gcd(a,b)=gcd(b,a%b);
+        while(b!=0) {
+            int oldValueOfb = b;
+            b=a%b;
+            a=oldValueOfb;
         }
-        return true;
+        //jb mera b 0 hoga tb, a ki place pr gcd milega
+        int ans=a;
+        return ans;
+
+
     }
+
     public static void main(String[] args) {
-      int num=11;
-        System.out.println(isPrimeOrNot(num));
+        System.out.println( getGCD(18,12));
     }
 
 
