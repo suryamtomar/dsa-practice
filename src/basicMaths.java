@@ -122,24 +122,35 @@ public class basicMaths {
 
 
     /// /problem 7
-    //GCD of a number greatest common divisor of a number or hcf
-    static int getGCD(int a,int b){
-        //gcd(a,b)=gcd(b,a%b);
-        while(b!=0) {
-            int oldValueOfb = b;
-            b=a%b;
-            a=oldValueOfb;
-        }
-        //jb mera b 0 hoga tb, a ki place pr gcd milega
-        int ans=a;
-        return ans;
+//    //GCD of a number greatest common divisor of a number or hcf
+//    static int getGCD(int a,int b){
+//        //gcd(a,b)=gcd(b,a%b);
+//        while(b!=0) {
+//            int oldValueOfb = b;
+//            b=a%b;
+//            a=oldValueOfb;
+//        }
+//        //jb mera b 0 hoga tb, a ki place pr gcd milega
+//        int ans=a;
+//        return ans;
+//
+//
+//    }
+//
+//    public static void main(String[] args) {
+//        System.out.println( getGCD(18,12));
+//    }
 
-
+    /// /problem 8
+    //LCM of a number
+    static int getLcm(int a,int b){
+        int GCD=getGCD(a,b);
+        //gcd(18,12)=6;
+        int product = a*b;
+        //product(a,b)=216
+        int LCM =product / GCD;
+        //216/6
+        return LCM;
     }
-
-    public static void main(String[] args) {
-        System.out.println( getGCD(18,12));
-    }
-
-
+    psvm
 }
