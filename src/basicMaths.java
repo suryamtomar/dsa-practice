@@ -157,6 +157,8 @@ public class basicMaths {
         System.out.println(getLcm(18,12));
     }
     /// /problem 9
-    //Armstrong numbe
+    //Armstrong number are the number that is equal to sum of power of its digit
+    //abc=Acube+Bcube+Ccube
+
 
 }
